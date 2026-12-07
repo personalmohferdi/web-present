@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a24">
+  <meta name="description" content="Presentasi interaktif Pertemuan 12: evaluasi kelayakan, manajemen perubahan, dan dampak keamanan sistem To-Be.">
+  <title>Evaluasi Kelayakan &amp; Dampak Keamanan — Pertemuan 12</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="presentation-app" id="presentationApp">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Kembali ke slide pertama">
+        <span class="brand-mark">P<span>12</span></span>
+        <span class="brand-copy"><b>INF1104</b><small>Interactive lecture</small></span>
+      </a>
+      <div class="header-center"><span class="live-dot"></span><span id="headerTitle">Evaluasi Kelayakan &amp; Dampak Keamanan</span></div>
+      <div class="header-actions">
+        <span class="presenter-chip"><i></i><span id="activePresenter">Mohamad Ferdiansyah</span></span>
+        <button class="icon-button" id="notesButton" type="button" aria-label="Tampilkan catatan pembicara" aria-expanded="false" aria-controls="notesPanel" title="Catatan pembicara (N)">▤<span class="button-label">Notes</span></button>
+        <button class="icon-button" id="presenterButton" type="button" aria-label="Aktifkan mode presenter" aria-expanded="false" aria-controls="presenterPanel" title="Mode presenter (P)">◫<span class="button-label">Presenter</span></button>
+        <button class="icon-button fullscreen-button" id="fullscreenButton" type="button" aria-label="Masuk layar penuh" title="Layar penuh (F)">⛶</button>
+      </div>
+    </header>
+
+    <main class="presentation-main" aria-label="Presentasi slide">
+      <div class="slide-count-row">
+        <span class="deck-label"><i></i> PERTEMUAN 12 <span class="slash">/</span> FEASIBILITY &amp; SECURITY</span>
+        <span class="slide-number"><b id="currentNumber">01</b><span>/</span><span id="totalNumber">24</span></span>
+      </div>
+      <section class="stage-wrap" aria-live="polite">
+        <div class="slide-stage" id="slideStage">
+          <div class="slide-surface" id="slideSurface"></div>
+        </div>
+      </section>
+      <div class="progress-track" role="progressbar" aria-label="Kemajuan presentasi" aria-valuemin="1" aria-valuemax="24" aria-valuenow="1"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="controlbar">
+        <div class="control-left">
+          <button class="nav-button" id="previousButton" type="button" aria-label="Slide sebelumnya" title="Sebelumnya (←)">← <span>Sebelumnya</span></button>
+        </div>
+        <div class="control-middle">
+          <label class="picker-wrap"><span class="sr-only">Pilih slide</span><select id="slidePicker" aria-label="Pilih slide"></select><b>⌄</b></label>
+          <span class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd><span>navigasi</span></span>
+        </div>
+        <div class="control-right">
+          <button class="nav-button next-button" id="nextButton" type="button" aria-label="Slide berikutnya" title="Berikutnya (→)"><span>Berikutnya</span> →</button>
+        </div>
+      </div>
+    </main>
+
+    <aside class="notes-panel" id="notesPanel" aria-label="Catatan pembicara" hidden>
+      <div class="panel-heading"><div><span class="panel-kicker">SPEAKER NOTES</span><b id="notesPresenter">Mohamad Ferdiansyah</b></div><button class="close-button" id="closeNotes" type="button" aria-label="Tutup catatan">×</button></div>
+      <p id="slideNotes"></p>
+      <div class="notes-footer"><span id="notesSlideTitle"></span><span id="notesSlideNumber"></span></div>
+    </aside>
+
+    <aside class="presenter-panel" id="presenterPanel" aria-label="Mode presenter" hidden>
+      <span class="panel-kicker">PRESENTER VIEW</span>
+      <b id="presenterName">Mohamad Ferdiansyah</b>
+      <p id="presenterArc"></p>
+      <div class="next-preview"><small>SLIDE BERIKUTNYA</small><span id="nextSlideTitle"></span></div>
+      <button class="text-button" id="closePresenter" type="button">Tutup mode presenter ×</button>
+    </aside>
+    <div class="sr-only" id="announcement" aria-live="polite"></div>
+  </div>
+
+  <script src="js/presenters.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/slides.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>
