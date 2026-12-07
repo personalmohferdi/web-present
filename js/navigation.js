@@ -120,6 +120,7 @@
   document.addEventListener("fullscreenchange", function () {
     const button = document.getElementById("fullscreenButton");
     const isFullscreen = Boolean(document.fullscreenElement);
+    document.getElementById("presentationApp").classList.toggle("is-fullscreen", isFullscreen);
     button.setAttribute("aria-label", isFullscreen ? "Keluar dari layar penuh" : "Masuk layar penuh");
     button.title = isFullscreen ? "Keluar dari layar penuh (F)" : "Layar penuh (F)";
   });
